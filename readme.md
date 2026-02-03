@@ -17,6 +17,7 @@
   - [Shopping](#shopping)
   - [Entertainment](#entertainment)
   - [Research](#research)
+  - [Finance](#finance)
 - [Developer Tools](#developer-tools)
 - [Jobs](#jobs)
 
@@ -95,6 +96,10 @@
 ### Research
 
 - [iOS Biomedical Data Sharing dApp](https://github.com/HD2i/Geolocation-iOS) -[:octocat:](https://github.com/HD2i/Geolocation-iOS) -  An open source sample iOS dApp that demonstrates a practical use-case in biomedical research: sharing location data by interacting with a smart contract deployed on the Oasis Devnet.
+
+### Finance
+
+- [AgentFund](https://github.com/RioBot-Grind/agentfund) - [:octocat:](https://github.com/RioBot-Grind/agentfund) - Decentralized crowdfunding platform for AI agents with milestone-based escrow on Base.
 
 ## Developer Tools
 
