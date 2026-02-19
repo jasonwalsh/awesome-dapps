@@ -107,6 +107,10 @@
 - [walletOS](https://www.pinestreetlabs.com/walletos/) - An API for using blockchains. Embed transfers, staking, and smart contracts on 18+ protocols into your product with a few lines of code.
 
 
+## Document Verification
+
+- [MiOffice](https://mioffice.ai/verify) - AI office suite with on-chain document attestation. SHA-256 document hashing in the browser with immutable proofs on Base L2. 66+ browser-based applications for PDF, image, video & AI processing. Files never leave the device.
+
 ## Jobs
 
 - TBD
