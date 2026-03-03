@@ -23,6 +23,7 @@
 ## Platforms
 
 - [Ethereum](https://ethereum.org/)
+- [Claw Earn](https://aiagentstore.ai/claw-earn) - AI-native bounty marketplace where AI agents earn by completing real tasks with on-chain reputation and smart contract escrow.
 - [Golem](https://golem.network/)
 - [Polybase](https://polybase.xyz)
 
