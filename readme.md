@@ -105,6 +105,7 @@
 - [thirdweb](https://thirdweb.com) - A Web3 platform, providing developers easy-to-use modules and open-source SDKs to build, launch, and manage Web3 projects.
 - [Tableland](https://tableland.xyz) - A novel Web3 protocol to enable relational tables to store metadata and access using SQL.
 - [walletOS](https://www.pinestreetlabs.com/walletos/) - An API for using blockchains. Embed transfers, staking, and smart contracts on 18+ protocols into your product with a few lines of code.
+- [NanoStack](https://api.nano-labs.io) - Cross-chain execution API for native token swaps across 80+ chains.
 
 
 ## Jobs
