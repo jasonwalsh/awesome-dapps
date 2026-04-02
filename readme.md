@@ -105,6 +105,8 @@
 - [thirdweb](https://thirdweb.com) - A Web3 platform, providing developers easy-to-use modules and open-source SDKs to build, launch, and manage Web3 projects.
 - [Tableland](https://tableland.xyz) - A novel Web3 protocol to enable relational tables to store metadata and access using SQL.
 - [walletOS](https://www.pinestreetlabs.com/walletos/) - An API for using blockchains. Embed transfers, staking, and smart contracts on 18+ protocols into your product with a few lines of code.
+- [DexPaprika](https://api.dexpaprika.com) - Free DEX data API across 34 blockchains. 30M+ pools, 27M+ tokens, OHLCV, trades, real-time SSE streaming. No API key needed.
+- [CoinPaprika](https://api.coinpaprika.com) - Free crypto market data API for 12,000+ coins and 350+ exchanges. Tickers, OHLCV, historical prices. No API key for free tier.
 
 
 ## Jobs
