@@ -80,6 +80,7 @@
 
 ### Entertainment
 
+- [Block Lottos](https://blocklottos.com/games) - A Polygon and Base blockchain lottery dApp with user-signed ticket transactions and weekly on-chain draws.
 - [Livepeer](https://livepeer.org/) - [:octocat:](https://github.com/livepeer) - An open platform for decentralized live video broadcasting
 
 ### Art
