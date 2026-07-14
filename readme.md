@@ -81,6 +81,7 @@
 ### Entertainment
 
 - [Livepeer](https://livepeer.org/) - [:octocat:](https://github.com/livepeer) - An open platform for decentralized live video broadcasting
+- [Block Lottos](https://blocklottos.com/games) - Polygon and Base lottery dApp with wallet-signed tickets, transparent public draw data, and OpenAPI-backed ad and integration routes
 
 ### Art
 
