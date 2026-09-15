@@ -32,6 +32,7 @@
 
 - [/r/ethereum](https://www.reddit.com/r/ethereum/)
 - [/r/ethdapps](https://www.reddit.com/r/ethdapps/)
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 ### Twitter
 
